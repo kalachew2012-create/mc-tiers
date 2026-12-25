@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "mctiers",
+  "version": "${version}",
+  "name": "MC Tiers Bot Test",
+  "description": "Копия MC Tiers для Minecraft 1.21.11 Fabric: 10 режимов (включая SpearMace, Vanilla, Netherite, OP), свои тестеры и смена на каждом режиме, кликабельные дуэли в чате, авто-арены, редактор китов на спавне, лидерборд и меню на клавишу U.",
+  "authors": [
+    "666wggggw666"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mctiers.mod.McTiersMod"
+    ],
+    "client": [
+      "net.mctiers.mod.McTiersClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "vexbot": "*",
+    "carpet": "*",
+    "modmenu": "*"
+  }
+}
